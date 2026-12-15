@@ -1,0 +1,24 @@
+{
+  "name": "bankapp",
+  "version": "1.0.0",
+  "description": "A simple bank app project w/ basic functionalities",
+  "repository": {
+    "type": "git",
+    "url": "butAboy"
+  },
+  "license": "ISC",
+  "author": "Banzy",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

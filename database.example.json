@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "usr_admin_1",
+      "fullName": "Bank Admin",
+      "email": "admin@example.com",
+      "isAdmin": true
+    },
+    {
+      "id": "usr_1001",
+      "fullName": "Chidi Nwosu",
+      "email": "chidi.nwosu@example.com",
+      "phoneNumber": "+2348034519820",
+      "isAdmin": false
+    }
+  ],
+  "accounts": [
+    {
+      "id": "acc_1001",
+      "userId": "usr_1001",
+      "accountNumber": "0123456789",
+      "accountType": "savings",
+      "currency": "NGN",
+      "balance": 24500050,
+      "status": "active",
+      "createdAt": "2026-01-15T09:30:00Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "txn_9001",
+      "accountId": "acc_1001",
+      "type": "credit",
+      "amount": 30000000,
+      "description": "Salary deposit",
+      "timestamp": "2026-11-28T08:15:00Z",
+      "balanceAfter": 30000000,
+      "relatedAccountId": null,
+      "transactionGroupId": null,
+      "createdBy": "usr_1001"
+    },
+    {
+      "id": "txn_9002",
+      "accountId": "acc_1001",
+      "type": "debit",
+      "amount": 5499950,
+      "description": "Utility & internet bills",
+      "timestamp": "2026-11-30T14:22:10Z",
+      "balanceAfter": 24500050,
+      "relatedAccountId": null,
+      "transactionGroupId": null,
+      "createdBy": "usr_1001"
+    }
+  ]
+}

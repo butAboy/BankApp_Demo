@@ -1,0 +1,181 @@
+{
+  "users": [
+    {
+      "id": "usr_1001",
+      "fullName": "Chidi Nwosu",
+      "phoneNumber": "+2348034519820",
+      "email": "chidi.nwosu@example.com",
+      "accountNumber": "0123456789",
+      "accountType": "savings",
+      "isAdmin": false,
+      "currency": "NGN",
+      "balance": 245000.5,
+      "status": "active",
+      "createdAt": "2026-01-15T09:30:00Z",
+      "transactions": [
+        {
+          "id": "txn_9001",
+          "type": "credit",
+          "amount": 300000,
+          "description": "Salary deposit",
+          "timestamp": "2026-11-28T08:15:00Z"
+        },
+        {
+          "id": "txn_9002",
+          "type": "debit",
+          "amount": 54999.5,
+          "description": "Utility & internet bills",
+          "timestamp": "2026-11-30T14:22:10Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_1002",
+      "fullName": "Amina Bello",
+      "phoneNumber": "+2348091123456",
+      "email": "amina.bello@example.com",
+      "accountNumber": "0234567890",
+      "accountType": "current",
+      "currency": "NGN",
+      "isAdmin": false,
+      "balance": 816802,
+      "status": "active",
+      "createdAt": "2026-02-10T11:05:00Z",
+      "transactions": [
+        {
+          "id": "txn_9003",
+          "type": "credit",
+          "amount": 950000,
+          "description": "Client invoice payment",
+          "timestamp": "2026-11-25T16:40:00Z"
+        },
+        {
+          "id": "txn_9004",
+          "type": "debit",
+          "amount": 137600,
+          "description": "Equipment supply order",
+          "timestamp": "2026-12-01T10:12:45Z"
+        },
+        {
+          "id": "txn_0234567890_mxi650b8_fe6cffe3",
+          "type": "credit",
+          "amount": 400,
+          "description": "deposit",
+          "timestamp": "2026-12-10T23:08:49.754Z"
+        },
+        {
+          "id": "txn_0234567890_mxi68psy_33b79299",
+          "type": "credit",
+          "amount": 4000,
+          "description": "Testing my account",
+          "timestamp": "2026-12-10T23:11:42.759Z"
+        },
+        {
+          "id": "txn_0234567890_mxiznoa0_1c679b12",
+          "type": "credit",
+          "amount": 1,
+          "description": "Testing my account",
+          "timestamp": "2026-12-11T12:55:09.485Z"
+        },
+        {
+          "id": "txn_0234567890_mxizoacn_cf3bcfd6",
+          "type": "credit",
+          "amount": 1,
+          "description": "Testing my account",
+          "timestamp": "2026-12-11T12:55:38.092Z"
+        },
+        {
+          "id": "txn_0234567890_mxizq6v5_a8e9e98b",
+          "type": "credit",
+          "amount": 1,
+          "description": "Testing my account",
+          "timestamp": "2026-12-11T12:57:06.885Z"
+        },
+        {
+          "id": "txn-0234567890-mxizsgkd-7f625d26",
+          "type": "credit",
+          "amount": 1,
+          "description": "Testing my account",
+          "timestamp": "2026-12-11T12:58:52.769Z"
+        },
+        {
+          "id": "txn_0234567890_mxj091m8_178b8127",
+          "type": "debit",
+          "amount": 1,
+          "description": "Testing my account",
+          "timestamp": "2026-12-11T13:11:46.549Z"
+        },
+        {
+          "id": "txn_0234567890_mxj1tqzp_593ab695",
+          "type": "debit",
+          "amount": 1,
+          "description": "Testing my account",
+          "timestamp": "2026-12-11T13:55:52.170Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_1003",
+      "fullName": "Tunde Adeyemi",
+      "phoneNumber": "+2347065589012",
+      "email": "tunde.adeyemi@example.com",
+      "accountNumber": "0345678901",
+      "accountType": "savings",
+      "isAdmin": false,
+      "currency": "NGN",
+      "balance": 18750.25,
+      "status": "active",
+      "createdAt": "2026-04-03T15:20:00Z",
+      "transactions": [
+        {
+          "id": "txn_9005",
+          "type": "credit",
+          "amount": 45000,
+          "description": "Freelance gig payout",
+          "timestamp": "2026-11-20T12:00:00Z"
+        },
+        {
+          "id": "txn_9006",
+          "type": "debit",
+          "amount": 26249.75,
+          "description": "Transport & groceries",
+          "timestamp": "2026-12-02T18:05:30Z"
+        }
+      ]
+    },
+    {
+      "id": "usr_1004",
+      "fullName": "Ngozi Okafor",
+      "phoneNumber": "+2348127743210",
+      "email": "ngozi.okafor@example.com",
+      "accountNumber": "0456789012",
+      "accountType": "savings",
+      "isAdmin": false,
+      "currency": "NGN",
+      "balance": 0,
+      "status": "frozen",
+      "createdAt": "2026-06-19T08:45:00Z",
+      "transactions": []
+    },
+    {
+      "id": "admin_0001",
+      "fullName": "Emeka Obi",
+      "phoneNumber": "+2348039988776",
+      "email": "emeka.obi@bank.com",
+      "isAdmin": true,
+      "createdAt": "2026-07-15T14:30:00Z",
+      "role": "operations_officer",
+      "status": "active"
+    },
+    {
+      "id": "admin_0002",
+      "fullName": "Oiza Suberu",
+      "phoneNumber": "+2348033908776",
+      "email": "oizaS@bank.com",
+      "isAdmin": true,
+      "createdAt": "2026-07-15T14:30:00Z",
+      "role": "operations_officer",
+      "status": "active"
+    }
+  ]
+}
